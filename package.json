@@ -1,0 +1,23 @@
+{
+  "name": "tressloom-spec",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Specification-only repository for Tressloom, an art, music and design web experience.",
+  "license": "MIT",
+  "scripts": {
+    "lint": "markdownlint-cli2",
+    "check:repo": "node scripts/check-repo.mjs",
+    "check": "npm run lint && npm run check:repo",
+    "verify": "npm run check"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "markdownlint-cli2": "^0.24.2"
+  },
+  "overrides": {
+    "katex": "^0.19.1"
+  }
+}
